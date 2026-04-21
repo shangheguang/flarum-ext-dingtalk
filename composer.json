@@ -1,0 +1,29 @@
+{
+    "name": "shangheguang/flarum-ext-dingtalk",
+    "description": "DingTalk OAuth login for Flarum",
+    "type": "flarum-extension",
+    "keywords": ["flarum", "dingtalk", "oauth", "login"],
+    "license": "MIT",
+    "require": {
+        "flarum/core": "^1.8",
+        "league/oauth2-client": "^2.7"
+    },
+    "require-dev": {
+        "flarum/testing": "^1.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "Shangheguang\\DingTalk\\": "src/"
+        }
+    },
+    "extra": {
+        "flarum-extension": {
+            "title": "DingTalk Login",
+            "icon": {
+                "name": "fas fa-qrcode",
+                "backgroundColor": "#0089FF",
+                "color": "#fff"
+            }
+        }
+    }
+}

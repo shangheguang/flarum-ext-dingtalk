@@ -1,0 +1,10 @@
+shangheguang-dingtalk:
+  admin:
+    settings:
+      enabled_label: 启用钉钉登录
+      app_key_label: AppKey
+      app_secret_label: AppSecret
+
+  forum:
+    log_in:
+      with_dingtalk_button: 钉钉登录
